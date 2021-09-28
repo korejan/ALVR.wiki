@@ -1,4 +1,3 @@
-# ALXR Client
 ## Usage
 
 ### Non Android Platforms (Linux, Windows, etc)
