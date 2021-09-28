@@ -5,6 +5,7 @@
 2. Start the ALVR server/SteamVR
 3. Run alxr-client(.exe), some of the available options:
    *  -g, --graphics `D3D11/D3D12/Vulkan/Vulkan2/OpenGL/GLES/auto` default is `auto`
+   * --localhost       When running the client and server on the same PC.
    *  -v, --verbose    Enables verbose output in the commandline.
 4. New connection should be made to the server, click on the `trust` button
 5. To exit the client, hold the controller menu button for 4 seconds.
