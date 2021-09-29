@@ -21,7 +21,7 @@ A guide on how to setup this up can be found [here](https://youtu.be/Y4JZaKQdmtw
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
 * Oculus PC and Mobile
-* SteamVR (OpenXR)
+* SteamVR (OpenXR) - Linux and Windows
 * Monado
     * Linux and Windows
     * Android untested, awaiting release of android loader
@@ -61,7 +61,7 @@ Intall Visual Studio 2019 (or above), make sure the VS packages for the C++ comp
 ### Linux/Other
 * Clang(-C++)
 * CMake
-* Ninja (preferred, cmake generator is overriable)
+* Ninja (preferred, cmake generator is overridable)
 ### Android/Quest
 * Install Latest version of [Android Studio](https://developer.android.com/studio),
 * Open the SDK Manager and install:
