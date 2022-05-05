@@ -13,7 +13,7 @@ ALXR is a cross-platform/device OpenXR based client for ALVR. This project is st
 
 Download the [ALVR server](https://github.com/alvr-org/ALVR/releases/tag/v18.2.1) (v18.2.1 as of writing), follow the steps to install, setup and run on any of the supported platforms. 
 
-Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported and will cause the views to be incorrectly displayed.
+Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported and will cause the views to be incorrectly rendered.
 
 ## Non Android Platforms (Linux, Windows, etc)
 1. Set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
