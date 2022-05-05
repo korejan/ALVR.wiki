@@ -10,6 +10,9 @@ ALXR is a cross-platform/device OpenXR based client for ALVR. This project is st
 
 # Usage
 ## All Versions
+
+Download the [ALVR server](https://github.com/alvr-org/ALVR/releases/tag/v18.2.1) (v18.2.1 as of writing), follow the steps to install, setup and run on any of the supported platforms. 
+
 Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported and will cause the views to be incorrectly displayed.
 
 ## Non Android Platforms (Linux, Windows, etc)
