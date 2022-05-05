@@ -1,94 +1,87 @@
 # About & Status
-alxr-client is a cross-platform OpenXR based ALVR client, currently this client does not support video decoding or audio streams but this will be looked into soon, the current supported functionality is:
-* Sending HMD, Controller, and hand poses.
-* Full support for VR Controller inputs (buttons,Joystick,Trackpad,etc)
-* Haptic feedback.
-* Finger tracking support via `EXT_hand_tracking` extension.
-* Connection management with server.
-* Sending/Receiving some system properties, e.g:
-    * Tracking space changes
-    * Refresh rate changes (Quest only)
-    * Client Fov/IPD
-
-The intended use of this version of the client is to allow users with 2 or more headsets to be able to re-use them for the cases of:
-* Second headset as full body tracking kit
-* Be able to use different controllers with their main headset.
-
-A guide on how to setup this up can be found [here](https://youtu.be/Y4JZaKQdmtw), although this video was originally meant for doing this specifcally with the Quest 1/2, the exact same steps apply to any supporting headset with this client. 
-
-*Please note OpenVR Space calibrator is not supported on Linux, therefore there is no method to do space calibration on this platform*
+ALXR is a cross-platform/device OpenXR based client for ALVR. This project is still a work in progress and currently lacks microphone & audio streaming.
 
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
 * Oculus PC and Mobile
 * SteamVR (OpenXR) - Linux and Windows
 * Monado
-    * Linux and Windows
-    * Android untested, awaiting release of android loader
+    * Linux, Windows, Android
 
 # Usage
+## All Versions
+Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported and will cause the views to be incorrectly displayed.
 
 ## Non Android Platforms (Linux, Windows, etc)
 1. Set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
 2. Start the ALVR server/SteamVR
 3. Run alxr-client(.exe), some of the available flags:
    *  `-g`, `--graphics`    Options: `D3D11/D3D12/Vulkan/Vulkan2/OpenGL/GLES/auto` default is `auto` when not specificed.
+   *  `d`, `--decoder`      Options: `NVDEC/CUVID/D3D11VA/VAAPI/CPU` default is `D3D11VA` on windows and `VAAPI` on linux
+   *  `--decoder-thread-count=N`    Only applies to CPU based decoding.
    * `--localhost`          When running the client and server on the same PC (check below).
    *  `-v`, `--verbose`     Enables verbose output to the command line.
 4. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 5. To exit the client, hold the controller menu button for 4 seconds.
 
-## Android (Quest 1/2)
-* Install alxr-client(-unsigned).apk via sidequest or adb
-* Available System properties (set before running client)
-    * `adb shell debug.alxr.graphicsPlugin OpenGL/Vulkan/Vulkan2`
-    * `adb shell setprop debug.alxr.verbose true/false`
+## Android
+* Install alxr-client(*-platform-specific*).apk via sidequest or adb
+  * The version without a *-platform-specific* postfix is the generic version.
+* If installing the generic android version, the Android OpenXR runtime broker/loader: *installable_runtime_broker-release.apk* must be installed and an OpenXR runtime must be made active in the broker UI before starting the client.
+* If installing the generic android version on a device without any OpenXR runtime your only option is too build/install Monado *openxr_android-(inProcess|outOfProcess)-release.apk*
 
 ## Client & Server on the same PC.
 To run the client on the same machine as the server, use the `--localhost` flag.
 
-If you plan to use the "Tracking Only Ref" option with two headsets on the same PC (single GPU), this will only work under these conditions:
+If you plan to use the "Tracking Only Ref" option with two headsets **on the same host OS**, this will only work under these conditions:
 * SteamVR's OpenXR runtime must **not** be the active runtime (headset such as Vive (Pro), Valve Index only have OpenXR runtimes via SteamVR).
 * The first, main headset must run an OpenVR app
 
 # Build From Soure
 ## Prerequisites
 ### All Platforms
-* Install [rustup](https://rustup.rs/)
+* Install [rustup](https://rustup.rs/) and install rust
 * Install [LLVM](https://releases.llvm.org/download.html)
 ### Windows
-Intall Visual Studio 2019 (or above), make sure the VS packages for the C++ compiler, cmake and Ninja are selected.
+Intall Visual Studio 2022, make sure the VS packages for the C++ compiler, cmake and Ninja are selected.
 ### Linux/Other
-* Clang(-C++)
+* Clang(-C++)/gcc(g++)
 * CMake
 * Ninja (preferred, cmake generator is overridable)
 ### Android/Quest
 * Install Latest version of [Android Studio](https://developer.android.com/studio),
 * Open the SDK Manager and install:
-  * SDK Platforms ->  Android 11 (**API level 30**)
-  * SDK Tools -> **NDK v22**, latest **CMAKE** (SDK manager version, not offical versions)
-* Set the environment variables `ANDROID_SDK_HOME`, `ANDROID_NDK_HOME`, `ANDROID_NDK_ROOT`
+  * SDK Platforms ->  Android 12 (**API level 32**)
+  * SDK Tools -> **NDK v23.1.x or higher**, latest **CMAKE 3.18.1 or higher** 
+* Set the environment variables `ANDROID_SDK_ROOT`, `ANDROID_NDK_ROOT`
 * Install rust components:
-    * `rustup target add aarch64-linux-android (+additional-android-targets)`
-    * `cargo install cargo-apk`
+    * `rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android i686-linux-android`
+    * `cargo install cargo-apk --git https://github.com/korejan/android-ndk-rs.git --branch android-manifest-entries`
+      * Do not install other versions, they currently do not generating some required Android manifest entries.
 
 ## Deploy Builds for Non-Android Platforms (Linux/Win/etc)
 1. `CD` to root of ALVR folder
-2. `cargo xtask build-alxr-client (--release) (--reproducible) (--fetch)`
-3. Check the folder `build/alxr_client_`*platform*
+2. `cargo xtask build-alxr-client (--release) (--reproducible) (--fetch) (--bundle-ffmpeg*) (--no-nvidia**)`
+   * `--bundle-ffmpeg` is linux only
+   * `--no-nvidia` disables CUDA interop.
+3. Check the folder *build/(debug/release)/alxr_client_(windows|linux)(_cuda)
 
 ## Deploy Builds for Android (Quest 1/2)
 1. `CD` to root of ALVR folder
-2. `cargo xtask build-alxr-android (--release) (--reproducible) (--fetch)`
-3. Check the folder `build/alxr_client_android`
+2. `cargo xtask build-alxr-android (--release) (--reproducible) (--fetch) (--generic) (--oculus-quest) (--pico-neo) (--all-flavors)`
+   * OR: `cargo xtask build-alxr-(quest|pico)`
+3. Check the folder *build/(debug/release)/alxr_client_android*
 4. Install via Sidequest or ADB
 
 ## Dev Builds for Non-Android Platforms (Linux/Win/etc)
 1. `CD` to the root of ALVR folder
-2. `cargo build -p alxr-client (--release)`
-3. and/or `cargo run -p alxr-client (-- run-flags)`
+2. Optional: `cargo update`
+3. `cargo build -p alxr-client (--release) (--features=cuda-interop)`
+4. and/or `cargo run -p alxr-client (--release) (--features=cuda-interop) (-- *run-flags*)`
 
 ## Dev Builds for Android (Quest 1/2)
 1. `CD` to root of ALVR folder
-2. `cargo apk build -p alxr-android-client (--release)`
-3. and/or `cargo apk run -p alxr-android-client (--release)`
+2. Optional: `cargo update`
+3. `cargo apk build -p alxr-android-client (--release) (--target-dir=target/(quest|pico)*)`
+4. and/or `cargo apk run -p alxr-android-client (--release) (--target-dir=target/(quest|pico)*)`
+* If testing multiple android flavors please set `--target-dir` option as workaround to a limitation of cargo-apk, if not incorrect shared libraries for specific platform will be packaged.
