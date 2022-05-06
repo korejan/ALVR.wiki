@@ -28,6 +28,10 @@ Please disable the `Foveated encoding` option in the ALVR dashboard before use, 
 5. To exit the client, hold the controller menu button for 4 seconds.
 
 ## Android
+
+If you are going to use Monado (for generic android), before starting please make sure that your device has the minimum required Vulkan extensions to run Monado [here](https://monado.pages.freedesktop.org/monado/vulkan-extensions.html).
+To check this you can either check if your device is already in the [vulkan.gpuinfo](https://vulkan.gpuinfo.org/) or install tool such as [VulkanCapsViewer](https://vulkan.gpuinfo.org/download.php).
+
 * Install alxr-client(*-platform-specific*).apk via sidequest or adb
   * The version without a *-platform-specific* postfix is the generic version.
 * If installing the generic android version, the Android OpenXR runtime broker/loader: *installable_runtime_broker-release.apk* must be installed and an OpenXR runtime must be made active in the broker UI before starting the client.
