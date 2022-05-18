@@ -52,10 +52,14 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 ### Windows
 * Intall Visual Studio 2022, make sure the VS packages for the C++ compiler, cmake and Ninja are selected.
 * Install [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#windows)
+* Optional CUDA-toolkit (for cude-interop)
 ### Linux/Other
 * Clang(-C++)/gcc(g++)
 * CMake
 * Ninja (preferred, cmake generator is overridable)
+* [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#linux)
+* Optional CUDA-toolkit (for cude-interop)
+* ffmpeg
 ### Android/Quest
 * Install Latest version of [Android Studio](https://developer.android.com/studio),
 * Open the SDK Manager and install:
