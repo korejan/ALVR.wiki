@@ -50,7 +50,8 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * Install [rustup](https://rustup.rs/) and install rust
 * Install [LLVM](https://releases.llvm.org/download.html)
 ### Windows
-Intall Visual Studio 2022, make sure the VS packages for the C++ compiler, cmake and Ninja are selected.
+* Intall Visual Studio 2022, make sure the VS packages for the C++ compiler, cmake and Ninja are selected.
+* Install [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#windows)
 ### Linux/Other
 * Clang(-C++)/gcc(g++)
 * CMake
