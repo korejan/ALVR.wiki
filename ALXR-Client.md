@@ -71,6 +71,11 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
     * `cargo install cargo-apk --git https://github.com/korejan/android-ndk-rs.git --branch android-manifest-entries`
       * Do not install other versions, they currently do not generating some required Android manifest entries.
 
+## Pre-Build
+If the repository has been cloned with `git clone` only, before you begin making a build you will need to pull the ALXR-engine git-submodule:
+1. `CD` to root of ALVR folder
+2. run `git submodule update --init --recursive`
+
 ## Deploy Builds for Non-Android Platforms (Linux/Win/etc)
 1. `CD` to root of ALVR folder
 2. `cargo xtask build-alxr-client (--release) (--reproducible) (--fetch) (--bundle-ffmpeg*) (--no-nvidia**)`
