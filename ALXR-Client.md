@@ -99,6 +99,6 @@ If the repository has been cloned with `git clone` only, before you begin making
 ## Dev Builds for Android (Any Flavour)
 1. `CD` to root of ALVR folder
 2. Optional: `cargo update`
-3. `cargo apk build -p alxr-android-client (--release) (--target-dir=target/(quest|pico)*)`
-4. and/or `cargo apk run -p alxr-android-client (--release) (--target-dir=target/(quest|pico)*)`
+3. `cargo apk build -p alxr-(android-client|client-pico|client-pico) (--release) (--target-dir=target/(quest|pico)*)`
+4. and/or `cargo apk run -p alxr-(android-client|client-pico|client-pico) (--release) (--target-dir=target/(quest|pico)*)`
 * If testing multiple android flavors please set `--target-dir` option as workaround to a limitation of cargo-apk, if not incorrect shared libraries for specific platform will be packaged.
