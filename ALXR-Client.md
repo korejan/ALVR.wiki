@@ -69,7 +69,7 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * Install rust components:
     * `rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android i686-linux-android`
     * `cargo install cargo-apk --git https://github.com/korejan/android-ndk-rs.git --branch android-manifest-entries`
-      * Do not install other versions, they currently do not generating some required Android manifest entries.
+      * Do not install other versions, they currently do not generate some of the required Android manifest entries.
 
 ## Pre-Build
 If the repository has been cloned with `git clone` only, before you begin making a build you will need to pull the ALXR-engine git-submodule:
