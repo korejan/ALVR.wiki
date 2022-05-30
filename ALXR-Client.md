@@ -83,7 +83,7 @@ If the repository has been cloned with `git clone` only, before you begin making
    * `--no-nvidia` disables CUDA interop.
 3. Check the folder *build/(debug/release)/alxr_client_(windows|linux)(_cuda)
 
-## Deploy Builds for Android (Quest 1/2)
+## Deploy Builds for Android (Any Flavour)
 1. `CD` to root of ALVR folder
 2. `cargo xtask build-alxr-android (--release) (--reproducible) (--fetch) (--generic) (--oculus-quest) (--pico-neo) (--all-flavors)`
    * OR: `cargo xtask build-alxr-(quest|pico)`
@@ -96,7 +96,7 @@ If the repository has been cloned with `git clone` only, before you begin making
 3. `cargo build -p alxr-client (--release) (--features=cuda-interop)`
 4. and/or `cargo run -p alxr-client (--release) (--features=cuda-interop) (-- *run-flags*)`
 
-## Dev Builds for Android (Quest 1/2)
+## Dev Builds for Android (Any Flavour)
 1. `CD` to root of ALVR folder
 2. Optional: `cargo update`
 3. `cargo apk build -p alxr-android-client (--release) (--target-dir=target/(quest|pico)*)`
