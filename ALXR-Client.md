@@ -3,6 +3,7 @@ ALXR is a cross-platform/device OpenXR based client for ALVR. This project is st
 
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
+    * Hololens2 (Arm64, x64-emulator), Windows-x64 
 * Oculus PC and Mobile
 * SteamVR (OpenXR) - Linux and Windows
 * Monado
@@ -49,22 +50,26 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 ### All Platforms
 * Install [rustup](https://rustup.rs/) and install rust
 * Install [LLVM](https://releases.llvm.org/download.html)
+* Install [Python3](https://www.python.org/downloads/)
+
 ### Windows
 * Intall Visual Studio 2022, make sure the VS packages for the C++ compiler, cmake and Ninja are selected.
-* Install [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#windows)
+* Install [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#windows) (make sure glslangValidator is selected)
 * Optional CUDA-toolkit (for cude-interop)
+
 ### Linux/Other
 * Clang(-C++)/gcc(g++)
 * CMake
 * Ninja (preferred, cmake generator is overridable)
-* [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#linux)
+* [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#linux) (make sure glslangValidator is installed)
 * Optional CUDA-toolkit (for cude-interop)
 * ffmpeg
+
 ### Android/Quest
 * Install Latest version of [Android Studio](https://developer.android.com/studio),
 * Open the SDK Manager and install:
   * SDK Platforms ->  Android 12 (**API level 32**)
-  * SDK Tools -> **NDK v23.1.x or higher**, latest **CMAKE 3.18.1 or higher** 
+  * SDK Tools -> **NDK v24.0.8215888**, latest **CMAKE 3.18.1 or higher** 
 * Set the environment variables `ANDROID_SDK_ROOT`, `ANDROID_NDK_ROOT`
 * Install rust components:
     * `rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android i686-linux-android`
