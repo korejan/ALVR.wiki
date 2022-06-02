@@ -11,11 +11,11 @@ ALXR is a cross-platform/device OpenXR based client for ALVR. This project is st
 
 # Tested HMDs / Devices
 * Quest 2 (Both Mobile & PC Oculus OpenXR runtimes)
-* Vive
+* HTC Vive
 * Valve Index
 * Lenovo Explorer
 * Hololens 2
-* Leap Motion Controller (Ultraleap OpenXR API Layer for EXT_hand_tracking)
+* Leap Motion Controller (Ultraleap's OpenXR API Layer for `EXT_hand_tracking` extension)
 * Asus Rog 2 Phone
 * Samsung Galaxy S10/S20/S22
 * Xiaomi Mi 10T Pro
@@ -50,7 +50,7 @@ To check this you can either check if your device details has already been uploa
 * If installing the generic android version on a device without any OpenXR runtime your only option is too build/install Monado *openxr_android-(inProcess|outOfProcess)-release.apk*
 
 ## Client & Server on the same PC.
-To run the client on the same machine as the server, use the `--localhost` flag.
+To run the client on the same device / host OS as the server, use the `--localhost` flag. Please note, currently this only works with a TCP connection.
 
 If you plan to use the "Tracking Only Ref" option with two headsets **on the same host OS**, this will only work under these conditions:
 * SteamVR's OpenXR runtime must **not** be the active runtime (headset such as Vive (Pro), Valve Index only have OpenXR runtimes via SteamVR).
@@ -76,7 +76,7 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * Optional CUDA-toolkit (for cude-interop)
 * ffmpeg
 
-### Android (Any/All Flavours)
+### Android (All Flavours)
 * Install Latest version of [Android Studio](https://developer.android.com/studio),
 * Open the SDK Manager and install:
   * SDK Platforms ->  Android 12 (**API level 32**)
