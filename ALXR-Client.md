@@ -1,5 +1,5 @@
 # About & Status
-ALXR is a cross-platform/device OpenXR based client for ALVR. This project is still a work in progress and currently lacks microphone & audio streaming.
+ALXR is a cross-platform/device OpenXR based client for ALVR. This project is still a work in progress, audio & microphone support is currently android (all flavours) only.
 
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
@@ -14,7 +14,7 @@ ALXR is a cross-platform/device OpenXR based client for ALVR. This project is st
 * HTC Vive
 * Valve Index
 * Lenovo Explorer
-* Hololens 2
+* Hololens 2 (physical-arm64 & Emulator-x64)
 * Leap Motion Controller (Ultraleap's OpenXR API Layer for `EXT_hand_tracking` extension)
 * Asus Rog 2 Phone
 * Samsung Galaxy S10/S20/S22
@@ -38,6 +38,15 @@ Please disable the `Foveated encoding` option in the ALVR dashboard before use, 
    *  `-v`, `--verbose`     Enables verbose output to the command line.
 4. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 5. To exit the client, hold the controller menu button for 4 seconds.
+
+## UWP (x64/arm64) / Hololens 2
+1. For Hololens 2/WMR users, make sure WMR OpenXR runtime is up to date, you can obtain the latest version from the Microsoft Store.
+2. Install the uwp app bundle (*alxr-client-uwp_x.x.x.x_x64_arm64(_debug).msixbundle*)
+3. For windows desktop users, set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
+4. For Hololens 2 **Emulator users only**, you will need to forward ports in the VM for the server to establish a connection:
+![emulator_port_fordwarding](https://user-images.githubusercontent.com/64199710/172047956-d5cb77d1-cd4d-4a9b-9758-78e708098064.png)
+5. Run alxr-client-uwp from the start menu.
+6. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 
 ## Android
 
@@ -67,6 +76,17 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * Intall Visual Studio 2022, make sure the VS packages for the C++ compiler, cmake and Ninja are selected.
 * Install [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#windows) (make sure glslangValidator is selected)
 * Optional CUDA-toolkit (for cude-interop)
+
+### UWP/Hololens 2
+* Intall Visual Studio 2022, make sure the VS packages for the C++ compiler and cmake are selected.
+* Install the base UWP installer packages, make sure the following are selected:
+    * "C++ (v143) Universal Windows Platform tools" (for x64 targets such as Hololens2 emulator)
+    * "C++ (v143) Universal Windows Platform tools (AMR64)"
+    * Windows 10 SDK (10.0.20348.0)
+* In addition to the base rust(up) install, you will need to install nightly rust builds for UWP builds, you can run the following:
+    1. `rustup toolchain install nightly`
+    2. `rustup component add rust-src --toolchain nightly-x86_64-pc-windows-msvc`
+    3. `rustup update`
 
 ### Linux/Other
 * Clang(-C++)/gcc(g++)
@@ -99,6 +119,12 @@ If the repository has been cloned with `git clone` only, before you begin making
    * `--no-nvidia` disables CUDA interop.
 3. Check the folder *build/(debug/release)/alxr_client_(windows|linux)(_cuda)
 
+## Deploy Builds for UWP/Hololens 2
+1. `CD` to root of ALVR folder
+2. `cargo xtask build-alxr-uwp(-x64* | -arm64*) (--release) (--reproducible) (--fetch)`
+3. Check the folder *build/(debug/release)/alxr_client_uwp
+* Without the arch suffixes all arch targets are built into a single installable app bundle (.msixbundle).
+
 ## Deploy Builds for Android (Any Flavour)
 1. `CD` to root of ALVR folder
 2. `cargo xtask build-alxr-android (--release) (--reproducible) (--fetch) (--generic) (--oculus-quest) (--pico-neo) (--all-flavors)`
@@ -111,6 +137,15 @@ If the repository has been cloned with `git clone` only, before you begin making
 2. Optional: `cargo update`
 3. `cargo build -p alxr-client (--release) (--features=cuda-interop)`
 4. and/or `cargo run -p alxr-client (--release) (--features=cuda-interop) (-- *run-flags*)`
+
+## Dev Builds for UWP/Hololens 2
+1. In the command line run the `vcvarsall.bat` with either the following arguments:
+    * For x64 builds: `"vs-path/vcvarsall.bat" x64 uwp 10.0.20348.0 -vcvars_ver=14.32.31326`
+    * For arm64 builds: `"vs-path/vcvarsall.bat" amd64_arm64 uwp 10.0.20348.0 -vcvars_ver=14.32.31326`
+2. If you have the standalone version of cmake installed and in the system path you may run into issues making a compitable UWP build, in this case change your system path to make visual studio's version of cmake be used.
+3. `CD` to the root of ALVR folder
+4. Optional: `cargo update`
+5. `cargo +nightly build -Z build-std=std,panic_abort -p alxr-client-uwp --target (x64|aarch64)-uwp-windows-msvc`
 
 ## Dev Builds for Android (Any Flavour)
 1. `CD` to root of ALVR folder
