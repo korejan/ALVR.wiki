@@ -82,7 +82,7 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * Install the base UWP installer packages, make sure the following are selected:
     * "C++ (v143) Universal Windows Platform tools" (for x64 targets such as Hololens2 emulator)
     * "C++ (v143) Universal Windows Platform tools (AMR64)"
-    * Windows 10 SDK (10.0.20348.0)
+    * "Windows 10 SDK (10.0.20348.0)"
 * In addition to the base rust(up) install, you will need to install nightly rust builds for UWP builds, you can run the following:
     1. `rustup toolchain install nightly`
     2. `rustup component add rust-src --toolchain nightly-x86_64-pc-windows-msvc`
@@ -145,7 +145,7 @@ If the repository has been cloned with `git clone` only, before you begin making
 2. If you have the standalone version of cmake installed and in the system path you may run into issues making a compitable UWP build, in this case change your system path to make visual studio's version of cmake be used.
 3. `CD` to the root of ALVR folder
 4. Optional: `cargo update`
-5. `cargo +nightly build -Z build-std=std,panic_abort -p alxr-client-uwp --target (x64|aarch64)-uwp-windows-msvc`
+5. `cargo +nightly build -Z build-std=std,panic_abort -p alxr-client-uwp --target (x64|aarch64)-uwp-windows-msvc (--release)`
 
 ## Dev Builds for Android (Any Flavour)
 1. `CD` to root of ALVR folder
