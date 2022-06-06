@@ -109,7 +109,7 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * ffmpeg
 
 ### Android (All Flavors)
-* Install Latest version of [Android Studio](https://developer.android.com/studio),
+* Install [Android Studio](https://developer.android.com/studio),
 * Open the SDK Manager and install:
   * SDK Platforms ->  Android 12 (**API level 32**)
   * SDK Tools -> **NDK v24.0.8215888**, latest **CMAKE 3.18.1 or higher** 
