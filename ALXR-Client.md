@@ -102,6 +102,9 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
   * SDK Platforms ->  Android 12 (**API level 32**)
   * SDK Tools -> **NDK v24.0.8215888**, latest **CMAKE 3.18.1 or higher** 
 * Set the environment variables `ANDROID_SDK_ROOT`, `ANDROID_NDK_ROOT`
+* You may also need to set `JAVA_HOME`, you can refer to the jre included with android studio, typically the path for this is:
+    * Windows: _C:\Program Files\Android\Android Studio\jre_
+    * Linux: _/opt/android-studio/jre_
 * Install rust components:
     * `rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android i686-linux-android`
     * `cargo install cargo-apk --git https://github.com/korejan/android-ndk-rs.git --branch android-manifest-entries`
