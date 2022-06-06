@@ -49,7 +49,7 @@ Controllers/Hands may have positions and/or orientations misaligned, this is due
     * Prior to this you may need to install the app certifcate _alxr_client_TemporaryKey.pfx_ (obtained from the release page).
 3. For windows desktop users, set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
 4. For Hololens 2 **Emulator users only**:
-    * Server client discover may not work in which case you can manually add an entry to the trusted client list with the emulator adapter address (note this address always changes between sesions).
+    * Server client discovery may not work in which case you can manually add an entry to the trusted client list with the emulator adapter address (note this address always changes between sesions).
     * You will need to forward ports in the VM for the server to establish a connection:
 ![emulator_port_fordwarding](https://user-images.githubusercontent.com/64199710/172047956-d5cb77d1-cd4d-4a9b-9758-78e708098064.png)
 5. Run alxr-client-uwp from the start menu.
