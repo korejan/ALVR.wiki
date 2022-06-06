@@ -27,7 +27,7 @@ Download the [ALVR server](https://github.com/alvr-org/ALVR/releases/tag/v18.2.1
 
 Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported and will cause the views to be incorrectly rendered.
 
-Controllers/Hands may have positions and/or orientations mis-aligned, this is due to the server and controller emulation profiles originally being tuned for oculus controllers, the server will be updated to better suit various OpenXR controllers in the near future. Until then you can either zero out all of the position and rotation offsets in the dashboard advance controller settings or set them to a particular value to better match alignment.
+Controllers/Hands may have positions and/or orientations mis-aligned, this is due to the server and controller emulation profiles originally being tuned for oculus controllers, the server will be updated to better suit various OpenXR controllers in the near future. Until then you can either zero out all of the position and rotation offsets in the dashboard advance controller settings or set them to a particular value to better match alignment. Please note, if you change the controller emulation profile afterwood these offsets will be reset and you will need to set them again.
 
 ## Non Android Platforms (Linux, Windows, etc)
 1. Set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
