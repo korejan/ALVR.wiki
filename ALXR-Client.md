@@ -54,6 +54,9 @@ Controllers/Hands may have positions and/or orientations mis-aligned, this is du
 5. Run alxr-client-uwp from the start menu.
 6. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 
+Left closing/ed hand shape maps to grip value/click.
+Right closing/ed hand shape maps to trigger value/click.
+
 ## Android
 
 If you are going to use Monado (for generic android), before starting please make sure that your device has the minimum required Vulkan extensions to run Monado [here](https://monado.pages.freedesktop.org/monado/vulkan-extensions.html).
