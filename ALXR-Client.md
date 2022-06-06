@@ -39,7 +39,7 @@ Please disable the `Foveated encoding` option in the ALVR dashboard before use, 
 4. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 5. To exit the client, hold the controller menu button for 4 seconds.
 
-## UWP (x64/arm64) / Hololens 2
+## UWP (x64/arm64) / Hololens 2 (Device / Emulator)
 1. For Hololens 2/WMR users, make sure WMR OpenXR runtime is up to date, you can obtain the latest version from the Microsoft Store.
 2. Install the uwp app bundle (*alxr-client-uwp_x.x.x.x_x64_arm64(_debug).msixbundle*)
 3. For windows desktop users, set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
