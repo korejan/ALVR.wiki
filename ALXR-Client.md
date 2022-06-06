@@ -1,5 +1,5 @@
 # About & Status
-ALXR is a cross-platform/device OpenXR based client for ALVR. This project is still a work in progress, audio & microphone support is currently android (all flavours) only.
+ALXR is a cross-platform/device OpenXR based client for ALVR. This project is still a work in progress, audio & microphone support is currently android (all flavors) only.
 
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
@@ -10,7 +10,7 @@ ALXR is a cross-platform/device OpenXR based client for ALVR. This project is st
     * Linux, Windows, Android
 
 # Tested HMDs / Devices
-* Quest 2 (Both Mobile & PC Oculus OpenXR runtimes)
+* Quest 2 (Both Mobile & PC Oculus OpenXR run-times)
 * HTC Vive
 * Valve Index
 * Lenovo Explorer
@@ -27,7 +27,7 @@ Download the [ALVR server](https://github.com/alvr-org/ALVR/releases/tag/v18.2.1
 
 Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported and will cause the views to be incorrectly rendered.
 
-Controllers/Hands may have positions and/or orientations mis-aligned, this is due to the server and controller emulation profiles originally being tuned for oculus controllers, the server will be updated to better suit various OpenXR controllers in the near future. Until then you can either zero out all of the position and rotation offsets in the dashboard advance controller settings or set them to a particular value to better match alignment. Please note:
+Controllers/Hands may have positions and/or orientations misaligned, this is due to the server and controller emulation profiles originally being tuned for oculus controllers, the server will be updated to better suit various OpenXR controllers in the near future. Until then you can either zero out all of the position and rotation offsets in the dashboard advance controller settings or set them to a particular value to better match alignment. Please note:
 * Each controller emulation profile will require different position/rotation offsets (if not only zero'ing them out).
 * If you change the controller emulation profile afterwards these offsets will be reset and you will need to set them again.
 
@@ -46,10 +46,10 @@ Controllers/Hands may have positions and/or orientations mis-aligned, this is du
 ## UWP (x64/arm64) / Hololens 2 (Device / Emulator)
 1. For Hololens 2/WMR users, make sure WMR OpenXR runtime is up to date, you can obtain the latest version from the Microsoft Store.
 2. Install the uwp app bundle (*alxr-client-uwp_x.x.x.x_x64_arm64(_debug).msixbundle*)
-    * Prior to this you may need to install the app certifcate `alxr_client_TemporaryKey.pfx` (obtained from the release page).
+    * Prior to this you may need to install the app certifcate _alxr_client_TemporaryKey.pfx_ (obtained from the release page).
 3. For windows desktop users, set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
 4. For Hololens 2 **Emulator users only**:
-    * Server client discover may not work in which case you can manually add an entry to the trusted client list with the emulator adaptor address (note this address always changes between sesions).
+    * Server client discover may not work in which case you can manually add an entry to the trusted client list with the emulator adapter address (note this address always changes between sesions).
     * You will need to forward ports in the VM for the server to establish a connection:
 ![emulator_port_fordwarding](https://user-images.githubusercontent.com/64199710/172047956-d5cb77d1-cd4d-4a9b-9758-78e708098064.png)
 5. Run alxr-client-uwp from the start menu.
@@ -64,7 +64,7 @@ If you are going to use Monado (for generic android), before starting please mak
 To check this you can either check if your device details has already been uploaded to [vulkan.gpuinfo](https://vulkan.gpuinfo.org/) or install a tool such as [VulkanCapsViewer](https://vulkan.gpuinfo.org/download.php).
 
 * Install alxr-client(*-platform-specific*).apk via sidequest or adb
-  * The version without a *-platform-specific* postfix is the generic version.
+  * The version without a *-platform-specific* post-fix is the generic version.
 * If installing the generic android version, the Android OpenXR runtime broker/loader: *installable_runtime_broker-release.apk* must be installed and an OpenXR runtime must be made active in the broker UI before starting the client.
 * If installing the generic android version on a device without any OpenXR runtime your only option is too build/install Monado *openxr_android-(inProcess|outOfProcess)-release.apk*
 
@@ -108,7 +108,7 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * Optional CUDA-toolkit (for cude-interop)
 * ffmpeg
 
-### Android (All Flavours)
+### Android (All Flavors)
 * Install Latest version of [Android Studio](https://developer.android.com/studio),
 * Open the SDK Manager and install:
   * SDK Platforms ->  Android 12 (**API level 32**)
@@ -162,7 +162,7 @@ If the repository has been cloned with `git clone` only, before you begin making
 4. Optional: `cargo update`
 5. `cargo +nightly build -Z build-std=std,panic_abort -p alxr-client-uwp --target (x64|aarch64)-uwp-windows-msvc (--release)`
 
-## Dev Builds for Android (Any Flavour)
+## Dev Builds for Android (Any Flavor)
 1. `CD` to root of ALVR folder
 2. Optional: `cargo update`
 3. `cargo apk build -p alxr-(android-client|client-quest|client-pico) (--release) (--target-dir=target/(quest|pico)*)`
