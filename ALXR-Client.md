@@ -46,6 +46,7 @@ Controllers/Hands may have positions and/or orientations mis-aligned, this is du
 ## UWP (x64/arm64) / Hololens 2 (Device / Emulator)
 1. For Hololens 2/WMR users, make sure WMR OpenXR runtime is up to date, you can obtain the latest version from the Microsoft Store.
 2. Install the uwp app bundle (*alxr-client-uwp_x.x.x.x_x64_arm64(_debug).msixbundle*)
+    * Prior to this you may need to install the app certifcate `alxr_client_TemporaryKey.pfx` (obtained from the release page).
 3. For windows desktop users, set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
 4. For Hololens 2 **Emulator users only**:
     * Server client discover may not work in which case you can manually add an entry to the trusted client list with the emulator adaptor address (note this address always changes between sesions).
