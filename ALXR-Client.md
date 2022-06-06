@@ -81,7 +81,9 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * Intall Visual Studio 2022, make sure the VS packages for the C++ compiler and cmake are selected.
 * Install the base UWP installer packages, make sure the following are selected:
     * "C++ (v143) Universal Windows Platform tools" (for x64 targets such as Hololens2 emulator)
+        * vs installer component: _Microsoft.VisualStudio.ComponentGroup.UWP.VC_
     * "C++ (v143) Universal Windows Platform tools (AMR64)"
+        * vs installer component: _Microsoft.VisualStudio.Component.UWP.VC.ARM64_
     * "Windows 10 SDK (10.0.20348.0)"
 * In addition to the base rust(up) install, you will need to install nightly rust builds for UWP builds, you can run the following:
     1. `rustup toolchain install nightly`
