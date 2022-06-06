@@ -44,7 +44,7 @@ Please disable the `Foveated encoding` option in the ALVR dashboard before use, 
 2. Install the uwp app bundle (*alxr-client-uwp_x.x.x.x_x64_arm64(_debug).msixbundle*)
 3. For windows desktop users, set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
 4. For Hololens 2 **Emulator users only**:
-    * Server client discover may not work in which case you can manully add an entry to the trusted client list with the emulator adaptor address (note this address always changes between sesions).
+    * Server client discover may not work in which case you can manually add an entry to the trusted client list with the emulator adaptor address (note this address always changes between sesions).
     * You will need to forward ports in the VM for the server to establish a connection:
 ![emulator_port_fordwarding](https://user-images.githubusercontent.com/64199710/172047956-d5cb77d1-cd4d-4a9b-9758-78e708098064.png)
 5. Run alxr-client-uwp from the start menu.
