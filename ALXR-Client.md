@@ -58,15 +58,50 @@ Controllers/Hands may have positions and/or orientations misaligned, this is due
 Left closing/ed hand shape maps to grip value/click.
 Right closing/ed hand shape maps to trigger value/click.
 
-## Android
+## Android (All Flavors - Quest/Pico/Generic/etc)
 
-If you are going to use Monado (for generic android), before starting please make sure that your device has the minimum required Vulkan extensions to run Monado [here](https://monado.pages.freedesktop.org/monado/vulkan-extensions.html).
-To check this you can either check if your device details has already been uploaded to [vulkan.gpuinfo](https://vulkan.gpuinfo.org/) or install a tool such as [VulkanCapsViewer](https://vulkan.gpuinfo.org/download.php).
+1. Install alxr-client(*-platform-specific*).apk via sidequest or adb
+  * The version without a *-platform-specific* suffix is the [generic version](#android---generic).
+2. run alxr-client
+3. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 
-* Install alxr-client(*-platform-specific*).apk via sidequest or adb
-  * The version without a *-platform-specific* post-fix is the generic version.
-* If installing the generic android version, the Android OpenXR runtime broker/loader: *installable_runtime_broker-release.apk* must be installed and an OpenXR runtime must be made active in the broker UI before starting the client.
-* If installing the generic android version on a device without any OpenXR runtime your only option is too build/install Monado *openxr_android-(inProcess|outOfProcess)-release.apk*
+### Android - Generic
+
+The generic version (_alxr-client.apk_) uses the [cross-vendor android OpenXR loader](https://www.khronos.org/registry/OpenXR/specs/1.0/loader.html#android-active-runtime-location)
+
+Before using this version you must do the following:
+1. Install [installable_runtime_broker-release.apk](https://github.com/korejan/ALVR/releases/download/v0.7/installable_runtime_broker-release.apk), this is the [OpenXR runtime broker](https://www.khronos.org/registry/OpenXR/specs/1.0/loader.html#android-active-runtime-location).
+2. Run the runtime broker and in the UI select an OpenXR runtime to make active:
+
+![Screenshot_20220608-093245235](https://user-images.githubusercontent.com/64199710/172571833-d4f5a166-06fd-4228-95b6-aa3e61c062ff.jpg)
+
+3. If installing on an android device without a vendor specifc OpenXR runtime (such as a smartphone), your only option is to use [Monado for Android](#monado-android-users)
+
+### Monado Android Users
+
+Before starting please make sure that your device has the minimum required Vulkan extensions to run Monado [here](https://monado.pages.freedesktop.org/monado/vulkan-extensions.html). To check this you can either check if your device details has already been uploaded to [vulkan.gpuinfo](https://vulkan.gpuinfo.org/) or install a tool such as [VulkanCapsViewer](https://vulkan.gpuinfo.org/download.php).
+
+1. Obtain build of Monado for android, either by building from [source](https://gitlab.freedesktop.org/monado/monado) or download a [CI build](https://gitlab.freedesktop.org/monado/monado/-/pipelines):
+![image](https://user-images.githubusercontent.com/64199710/172580715-8ff02f77-3afb-4c8f-ac86-1cdc8197342e.png)
+    * For CI builds, currently only debug builds are made but (as of writing) there is a [merge request](https://gitlab.freedesktop.org/monado/monado/-/merge_requests/1368) to enable release builds.
+2. Install *openxr_android-(inProcess|outOfProcess)-(debug|release).apk*
+    * _outOfProcess_ is a library & background running service that enables features such system overlays on top of OpenXR apps.
+    * _inProcess_ is a shared library based OXR runtime only, currently this may work best for ALXR, especially on lower-end devices.
+3. Open Monado app and check it runs:
+
+![Screenshot_20220608-103204174](https://user-images.githubusercontent.com/64199710/172584018-07d4281d-cc53-42c7-b087-4aa6cdc75f05.jpg)
+
+4. While the Monado app is running, if a button is shown to enable vr mode/services please press it, you may still have "vr helper services" available even if Monado doe not show this by going into the system settings and search for "vr helper", then enable Monado:
+
+![Screenshot_20220608-103603353](https://user-images.githubusercontent.com/64199710/172585242-a3aa6059-eb6d-47e0-8365-c672795187e9.jpg)
+
+![Screenshot_20220608-103615597](https://user-images.githubusercontent.com/64199710/172585263-416484f5-516e-4af0-b219-f181234d3c9f.jpg)
+
+5. Run [OpenXR runtime broker](#android-generic) and select Monado as the active OpenXR runtime.
+6. Test everything works by installing and running the [hello_xr](https://github.com/KhronosGroup/OpenXR-SDK-Source/releases/download/release-1.0.22/hello_xr-Vulkan-release-1.0.22.apk) app
+7. If your device supports selecting diffent display refresh rates, Monado has partial support for the [XR_FB_display_refresh_rate](https://www.khronos.org/registry/OpenXR/specs/1.0/html/xrspec.html#XR_FB_display_refresh_rate) OpenXR extension. Before running ALXR (or any OpenXR android app) select your desired refresh rate.
+8. run alxr-client
+9. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 
 ## Client & Server on the same PC.
 To run the client on the same device / host OS as the server, use the `--localhost` flag. Please note, currently this only works with a TCP connection.
