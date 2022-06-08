@@ -91,7 +91,7 @@ Before starting please make sure that your device has the minimum required Vulka
 
 ![Screenshot_20220608-103204174](https://user-images.githubusercontent.com/64199710/172584018-07d4281d-cc53-42c7-b087-4aa6cdc75f05.jpg)
 
-4. While the Monado app is running, if a button is shown to enable vr mode/services please press it, you may still have "vr helper services" available even if Monado doe not show this by going into the system settings and search for "vr helper", then enable Monado:
+4. While the Monado app is running, if a button is shown to enable vr mode/services please press it, you may still have "vr helper services" available even if Monado does not show this by going into the system settings and search for "vr helper", then enable Monado:
 
 ![Screenshot_20220608-103603353](https://user-images.githubusercontent.com/64199710/172585242-a3aa6059-eb6d-47e0-8365-c672795187e9.jpg)
 
