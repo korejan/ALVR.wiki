@@ -83,7 +83,7 @@ Before starting please make sure that your device has the minimum required Vulka
 
 1. Obtain a build of Monado for android, either by building from [source](https://gitlab.freedesktop.org/monado/monado) or download a [CI build](https://gitlab.freedesktop.org/monado/monado/-/pipelines)
 ![image](https://user-images.githubusercontent.com/64199710/172587768-61397e52-19a9-4f21-b4a8-9468b267f29e.png)
-    * For CI builds, currently only debug builds are made but (as of writing) there is a [merge request](https://gitlab.freedesktop.org/monado/monado/-/merge_requests/1368) to enable release builds.
+    * **For CI builds, currently only debug builds are built** but (as of writing) there is a [merge request](https://gitlab.freedesktop.org/monado/monado/-/merge_requests/1368) to enable release builds.
 2. Install *openxr_android-(inProcess|outOfProcess)-(debug|release).apk*
     * _outOfProcess_ is a library & background running service that enables features such system overlays on top of OpenXR apps.
     * _inProcess_ is a shared library based OXR runtime only, currently this may work best for ALXR, especially on lower-end devices.
@@ -100,8 +100,9 @@ Before starting please make sure that your device has the minimum required Vulka
 5. Run [OpenXR runtime broker](#android---generic) and select Monado as the active OpenXR runtime.
 6. Test everything works by installing and running the [hello_xr](https://github.com/KhronosGroup/OpenXR-SDK-Source/releases/download/release-1.0.22/hello_xr-Vulkan-release-1.0.22.apk) app
 7. If your device supports selecting diffent display refresh rates, Monado has partial support for the [XR_FB_display_refresh_rate](https://www.khronos.org/registry/OpenXR/specs/1.0/html/xrspec.html#XR_FB_display_refresh_rate) OpenXR extension. Before running ALXR (or any OpenXR android app that supports using this extension) select your desired refresh rate.
-8. run alxr-client
-9. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
+8. Just before running alxr-client (or other OpenXR apps), hold the device in the desired orientation as Monado will use this as the base orientation on start-up.
+9. run alxr-client
+10. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 
 ## Client & Server on the same PC.
 To run the client on the same device / host OS as the server, use the `--localhost` flag. Please note, currently this only works with a TCP connection.
