@@ -1,6 +1,8 @@
 # About & Status
 ALXR is a cross-platform/device OpenXR based client for ALVR. This project is still a work in progress, audio & microphone support is currently android (all flavors) only.
 
+Project development videos can found [here](https://www.youtube.com/channel/UCiQJD2ObVjsZvxw60J7rIZw)
+
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
     * Hololens2 (Arm64, x64-emulator), Windows-x64 
