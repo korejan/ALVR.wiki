@@ -81,8 +81,7 @@ Before using this version you must do the following:
 
 Before starting please make sure that your device has the minimum required Vulkan extensions to run Monado [here](https://monado.pages.freedesktop.org/monado/vulkan-extensions.html). To check this you can either check if your device details has already been uploaded to [vulkan.gpuinfo](https://vulkan.gpuinfo.org/) or install a tool such as [VulkanCapsViewer](https://vulkan.gpuinfo.org/download.php).
 
-1. Obtain build of Monado for android, either by building from [source](https://gitlab.freedesktop.org/monado/monado) or download a [CI build](https://gitlab.freedesktop.org/monado/monado/-/pipelines):
-![image](https://user-images.githubusercontent.com/64199710/172580715-8ff02f77-3afb-4c8f-ac86-1cdc8197342e.png)
+1. Obtain build of Monado for android, either by building from [source](https://gitlab.freedesktop.org/monado/monado) or download a [CI build]![image](https://user-images.githubusercontent.com/64199710/172587768-61397e52-19a9-4f21-b4a8-9468b267f29e.png)
     * For CI builds, currently only debug builds are made but (as of writing) there is a [merge request](https://gitlab.freedesktop.org/monado/monado/-/merge_requests/1368) to enable release builds.
 2. Install *openxr_android-(inProcess|outOfProcess)-(debug|release).apk*
     * _outOfProcess_ is a library & background running service that enables features such system overlays on top of OpenXR apps.
