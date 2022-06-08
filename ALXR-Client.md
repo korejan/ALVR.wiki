@@ -61,7 +61,7 @@ Right closing/ed hand shape maps to trigger value/click.
 ## Android (All Flavors - Quest/Pico/Generic/etc)
 
 1. Install alxr-client(*-platform-specific*).apk via sidequest or adb
-  * The version without a *-platform-specific* suffix is the [generic version](#android---generic).
+    * The version without a *-platform-specific* suffix is the [generic version](#android---generic).
 2. run alxr-client
 3. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 
