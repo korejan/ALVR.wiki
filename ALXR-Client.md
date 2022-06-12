@@ -3,6 +3,8 @@ ALXR is a cross-platform/device OpenXR based client for ALVR. This project is st
 
 Project development videos can found [here](https://www.youtube.com/channel/UCiQJD2ObVjsZvxw60J7rIZw)
 
+Please note only Pico Neo 3 (any variant) has an OpenXR runtime.
+
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
     * Hololens2 (Arm64, x64-emulator), Windows-x64 
@@ -13,6 +15,7 @@ Project development videos can found [here](https://www.youtube.com/channel/UCiQ
 
 # Tested HMDs / Devices
 * Quest 2 (Both Mobile & PC Oculus OpenXR run-times)
+* Rift CV1
 * HTC Vive
 * Valve Index
 * Lenovo Explorer
