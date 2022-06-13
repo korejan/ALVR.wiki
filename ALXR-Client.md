@@ -64,6 +64,13 @@ Left closing/ed hand shape maps to grip value/click.
 Right closing/ed hand shape maps to trigger value/click.
 
 ## Android (All Flavors - Quest/Pico/Generic/etc)
+Requirements:
+* Min Android Version: Android 9
+* Vulkan support, required extensions (check on [vulkan.gpuinfo](https://vulkan.gpuinfo.org/) and/or with [VulkanCapsViewer](https://vulkan.gpuinfo.org/download.php)):
+    * `VK_KHR_get_physical_device_properties2`
+    * `VK_ANDROID_external_memory_android_hardware_buffer`
+    * `VK_EXT_queue_family_foreign`
+    * `VK_KHR_sampler_ycbcr_conversion`
 
 1. Install alxr-client(*-platform-specific*).apk via sidequest or adb
     * The version without a *-platform-specific* suffix is the [generic version](#android---generic).
@@ -72,7 +79,7 @@ Right closing/ed hand shape maps to trigger value/click.
 
 ### Android - Generic
 
-The generic version (_alxr-client.apk_) uses the [cross-vendor android OpenXR loader](https://www.khronos.org/registry/OpenXR/specs/1.0/loader.html#android-active-runtime-location)
+The generic version (_alxr-client.apk_) uses the [cross-vendor android OpenXR loader](https://www.khronos.org/registry/OpenXR/specs/1.0/loader.html#android-active-runtime-location).
 
 Before using this version you must do the following:
 1. Install [installable_runtime_broker-release.apk](https://github.com/korejan/ALVR/releases/download/v0.7/installable_runtime_broker-release.apk), this is the [OpenXR runtime broker](https://www.khronos.org/registry/OpenXR/specs/1.0/loader.html#android-active-runtime-location).
