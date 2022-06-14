@@ -95,7 +95,6 @@ Before starting please make sure that your device has the minimum required Vulka
 
 1. Obtain a build of Monado for android, either by building from [source](https://gitlab.freedesktop.org/monado/monado) or download a [CI build](https://gitlab.freedesktop.org/monado/monado/-/pipelines)
 ![image](https://user-images.githubusercontent.com/64199710/173704525-c07112da-e444-455e-b100-18a86f141e21.png)
-    * **For CI builds, currently only debug builds are built** but (as of writing) there is a [merge request](https://gitlab.freedesktop.org/monado/monado/-/merge_requests/1368) to enable release builds.
 2. Install *openxr_android-(inProcess|outOfProcess)-(debug|release).apk*
     * _outOfProcess_ is a library & background running service that enables features such system overlays on top of OpenXR apps.
     * _inProcess_ is a shared library based OXR runtime only, currently this may work best for ALXR, especially on lower-end devices.
