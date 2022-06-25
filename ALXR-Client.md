@@ -9,12 +9,14 @@ Please note only Pico Neo 3 (any variant) has an OpenXR runtime.
 * Windows Mixed Reality
     * Hololens 2 (Arm64, x64-emulator), Windows-x64 
 * Oculus PC and Mobile
+* Pico OpenXR Mobile
 * SteamVR (OpenXR) - Linux and Windows
 * Monado
     * Linux, Windows, Android
 
 # Tested HMDs / Devices
 * Quest 2 (Both Mobile & PC Oculus OpenXR run-times)
+* Pico Neo 3 Link
 * Rift CV1
 * HTC Vive
 * Valve Index
