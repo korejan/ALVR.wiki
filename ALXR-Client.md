@@ -26,6 +26,7 @@ Please note only Pico Neo 3 (any variant) has an OpenXR runtime.
 * Asus Rog 2 Phone
 * Samsung Galaxy S10/S20/S22
 * Xiaomi Mi 10T Pro
+* Poco X3 Pro
 
 # Usage
 ## All Versions
