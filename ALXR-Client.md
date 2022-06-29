@@ -34,9 +34,14 @@ Download the [ALVR server](https://github.com/alvr-org/ALVR/releases/tag/v18.2.3
 
 Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported and will cause the views to be incorrectly rendered.
 
-Controllers/Hands may have positions and/or orientations misaligned, this is due to the server and controller emulation profiles originally being tailored for oculus controllers, the server will be updated to better suit various OpenXR controllers in the near future. Until then you can either zero out all of the position and rotation offsets in the dashboard advance controller settings or set them to a particular value to better match alignment. Please note:
-* Each controller emulation profile will require different position/rotation offsets (if not only zero'ing them out).
-* If you change the controller emulation profile afterwards these offsets will be reset and you will need to set them again.
+When selecting a controller emulation profile in the ALVR server dashboard, with the exception of quest controllers, if the real (OpenXR) controller and emulated profile are the same, you will need to zero out both position and rotation offset, if the emulation profile is different you may need to try slightly different positoin/rotation offsets to better align with the real (OpenXR) controllers. In the ALVR dashboard, go to the headset tab, enable the "Show advanced options", and goto the controller section:
+
+![image](https://user-images.githubusercontent.com/64199710/176484192-c449ca9c-1d49-40c6-8b4d-5805a42b310a.png)
+
+
+Please note, If you change the controller emulation profile afterwards these offsets will be reset and you will need to set them again.
+
+In the future the ALVR server will be changed to include multiple sets of profiles for each [OpenXR interaction profile](https://www.khronos.org/registry/OpenXR/specs/1.0/html/xrspec.html#semantic-path-interaction-profiles).
 
 ## Non Android Platforms (Linux, Windows, etc)
 1. Set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
