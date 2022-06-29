@@ -47,6 +47,7 @@ Controllers/Hands may have positions and/or orientations misaligned, this is due
    *  `--decoder-thread-count=N`    Only applies to CPU based decoding.
    * `--localhost`          When running the client and server on the same PC (check below).
    *  `-v`, `--verbose`     Enables verbose output to the command line.
+   * `--no-linearize-srgb`  Disables sRGB linerization, use this if the output in your headset looks to "dark"
 4. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 5. To exit the client, hold the controller menu button for 4 seconds.
 
