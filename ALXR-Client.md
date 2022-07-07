@@ -86,6 +86,8 @@ Requirements:
 2. run alxr-client
 3. The first time the client runs, a new connection should be made to the server, click on the `trust` button.
 
+If you would like to use a wired USB connection, please follow [these instructions](https://github.com/alvr-org/ALVR/wiki/Use-ALVR-through-a-USB-connection)
+
 ### Android - Generic
 
 The generic version (_alxr-client.apk_) uses the [cross-vendor android OpenXR loader](https://www.khronos.org/registry/OpenXR/specs/1.0/loader.html#android-active-runtime-location).
