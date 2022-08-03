@@ -22,6 +22,7 @@ Please note only Pico Neo 3 (any variant) has an OpenXR runtime.
 * Rift CV1
 * HTC Vive
 * Valve Index
+* Pimax 5k
 * Lenovo Explorer
 * Hololens 2 (arm64-device & x64-Emulator)
 * Leap Motion Controller (Ultraleap's OpenXR API Layer for `EXT_hand_tracking` extension)
