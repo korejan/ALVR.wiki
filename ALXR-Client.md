@@ -219,7 +219,7 @@ If the repository has been cloned with `git clone` only, before you begin making
 1. In the command line run the `vcvarsall.bat` with either the following arguments:
     * For x64 builds: `"vs-path/vcvarsall.bat" x64 uwp 10.0.20348.0 -vcvars_ver=14.32.31326`
     * For arm64 builds: `"vs-path/vcvarsall.bat" amd64_arm64 uwp 10.0.20348.0 -vcvars_ver=14.32.31326`
-2. If you have the standalone version of cmake installed and in the system path you may run into issues making a compitable UWP build, in this case change your system path to make visual studio's version of cmake be used.
+2. If you have the standalone version of cmake installed and in the system path you may run into issues making a compatible UWP build, in this case change your system path to make visual studio's version of cmake be used.
 3. `CD` to the root of ALVR folder
 4. Optional: `cargo update`
 5. `cargo +nightly build -Z build-std=std,panic_abort -p alxr-client-uwp --target (x64|aarch64)-uwp-windows-msvc (--release)`
