@@ -17,7 +17,7 @@ Please note only Pico Neo 3 (any variant) has an OpenXR runtime.
 
 # Tested HMDs / Devices
 * Quest 2 (Both Mobile & PC Oculus OpenXR run-times)
-* Pico Neo 3 Link
+* Pico Neo 3 Link - Pro, Pro Eye with v4.8.x firmware
 * Vive Focus 3
 * Rift CV1
 * HTC Vive
