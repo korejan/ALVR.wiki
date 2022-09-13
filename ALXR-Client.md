@@ -172,8 +172,8 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 ### Android (All Flavors)
 * Install [Android Studio](https://developer.android.com/studio),
 * Open the SDK Manager and install:
-  * SDK Platforms ->  Android 12 (**API level 32**)
-  * SDK Tools -> **NDK v25.0.8775105**, **CMAKE 3.22.1** 
+  * SDK Platforms ->  Android 13 (**API level 33**)
+  * SDK Tools -> **NDK v25.1.8937393**, **CMAKE 3.22.1** 
 * Set the environment variables `ANDROID_SDK_ROOT`, `ANDROID_NDK_ROOT`
 * You may also need to set `JAVA_HOME`, you can refer to the jre included with android studio, typically the path for this is:
     * Windows: _C:\Program Files\Android\Android Studio\jre_
