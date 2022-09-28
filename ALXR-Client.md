@@ -51,7 +51,7 @@ In the future the ALVR server will be changed to include multiple sets of profil
 1. Set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
 2. Start the ALVR server/SteamVR
 3. Run alxr-client(.exe), some of the available flags:
-   *  `-g`, `--graphics`    Options: `D3D11/D3D12/Vulkan/Vulkan2/OpenGL/GLES/auto` default is `auto` when not specificed.
+   *  `-g`, `--graphics`    Options: `D3D11/D3D12/Vulkan/Vulkan2/auto` default is `auto` when not specificed.
    *  `d`, `--decoder`      Options: `NVDEC/CUVID/D3D11VA/VAAPI/CPU` default is `D3D11VA` on windows and `VAAPI` on linux
    *  `--decoder-thread-count=N`    Only applies to CPU based decoding.
    * `--localhost`          When running the client and server on the same PC (check below).
