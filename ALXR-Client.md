@@ -5,6 +5,8 @@ Project development videos can found [here](https://www.youtube.com/channel/UCiQ
 
 Please note only Pico Neo 3 (any variant) has an OpenXR runtime.
 
+Stable release builds are [here](https://github.com/korejan/ALVR/releases), Nightly builds are [here](https://github.com/korejan/ALXR-nightly/releases)
+
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
     * Hololens 2 (Arm64, x64-emulator), Windows-x64 
@@ -17,7 +19,7 @@ Please note only Pico Neo 3 (any variant) has an OpenXR runtime.
 
 # Tested HMDs / Devices
 * Quest 2 (Both Mobile & PC Oculus OpenXR run-times)
-* Pico Neo 3 Link - Pro, Pro Eye with v4.8.x firmware
+* Pico Neo 3 Link - Pro, Pro Eye with PUI v4.8.x and above
 * Vive Focus 3
 * Rift CV1
 * HTC Vive
