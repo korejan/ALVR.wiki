@@ -3,7 +3,7 @@ ALXR is a cross-platform/device OpenXR based client for ALVR. This project is st
 
 Project development videos can found [here](https://www.youtube.com/channel/UCiQJD2ObVjsZvxw60J7rIZw)
 
-Please note only Pico Neo 3 (any variant) has an OpenXR runtime.
+Please note only Pico Neo 3 (any variant) and Pico 4 have an OpenXR runtimes.
 
 Stable release builds are [here](https://github.com/korejan/ALVR/releases), Nightly builds are [here](https://github.com/korejan/ALXR-nightly/releases)
 
@@ -19,6 +19,7 @@ Stable release builds are [here](https://github.com/korejan/ALVR/releases), Nigh
 
 # Tested HMDs / Devices
 * Quest 2 (Both Mobile & PC Oculus OpenXR run-times)
+* Pico 4
 * Pico Neo 3 Link - Pro, Pro Eye with PUI v4.8.x and above
 * Vive Focus 3
 * Rift CV1
