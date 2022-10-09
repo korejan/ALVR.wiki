@@ -1,11 +1,13 @@
 # About & Status
-ALXR is a cross-platform/device OpenXR based client for ALVR. This project is still a work in progress, audio & microphone support is currently android (all flavors) only.
+ALXR is a cross-platform/device OpenXR based client for ALVR. It can be used to stream to a variety of standalone, wired, DIY VR and AR headsets with support for features such streaming hand-tracking and Quest passthrough modes. 
 
 Project development videos can found [here](https://www.youtube.com/channel/UCiQJD2ObVjsZvxw60J7rIZw)
 
-Pico users please note only Pico Neo 3 (any variant) and Pico 4 have OpenXR runtimes.
-
 Stable release builds are [here](https://github.com/korejan/ALVR/releases), Nightly builds are [here](https://github.com/korejan/ALXR-nightly/releases)
+
+This project is still a work in progress, audio & microphone support is currently android (all flavors) only.
+
+Pico users please note only Pico 4 and Pico Neo 3 (any variant) have OpenXR runtimes.
 
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
