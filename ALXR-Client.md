@@ -3,7 +3,7 @@ ALXR is a cross-platform/device OpenXR based client for ALVR. This project is st
 
 Project development videos can found [here](https://www.youtube.com/channel/UCiQJD2ObVjsZvxw60J7rIZw)
 
-Please note only Pico Neo 3 (any variant) and Pico 4 have an OpenXR runtimes.
+Pico users please note only Pico Neo 3 (any variant) and Pico 4 have an OpenXR runtimes.
 
 Stable release builds are [here](https://github.com/korejan/ALVR/releases), Nightly builds are [here](https://github.com/korejan/ALXR-nightly/releases)
 
