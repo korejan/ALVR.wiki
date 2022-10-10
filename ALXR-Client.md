@@ -41,7 +41,7 @@ Pico users please note only Pico 4 and Pico Neo 3 (any variant) have OpenXR runt
 
 Download the [ALVR server](https://github.com/alvr-org/ALVR/releases/tag/v18.2.3) (v18.2.3 as of writing), follow the steps to install, setup and run on any of the supported platforms. 
 
-Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported in the latest stable builds (***but supported in nightly buids***) and will cause the views to be incorrectly rendered.
+Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported in the latest stable builds (***but is supported in nightly buids***) and will cause the views to be incorrectly rendered.
 
 When selecting a controller emulation profile in the ALVR server dashboard, with the exception of quest controllers, if the real (OpenXR) controller and emulated profile are the same, you will need to zero out both position and rotation offset, if the emulation profile is different you may need to try slightly different position/rotation offsets to better align with the real (OpenXR) controllers. In the ALVR dashboard, go to the headset tab, enable the "Show advanced options", and goto the controller section:
 
