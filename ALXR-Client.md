@@ -143,17 +143,17 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 
 # Build From Soure
 ## Prerequisites
-### All Platforms
+### All Target Platform Clients
 * Install [rustup](https://rustup.rs/) and install rust
 * Install [LLVM](https://releases.llvm.org/download.html)
 * Install [Python3](https://www.python.org/downloads/)
 
-### Windows
+### Windows Client
 * Intall Visual Studio 2022, make sure the VS packages for the C++ compiler, cmake and Ninja are selected.
 * Install [Vulkan SDK](https://vulkan.lunarg.com/sdk/home#windows) (make sure glslangValidator is selected)
 * Optional CUDA-toolkit (for cude-interop)
 
-### UWP/Hololens 2
+### UWP/Hololens 2 Client
 * Intall Visual Studio 2022, make sure the VS packages for the C++ compiler and cmake are selected.
 * Install the base UWP installer packages, make sure the following are selected:
     * "C++ (v143) Universal Windows Platform tools" (for x64 targets such as Hololens2 emulator)
@@ -166,7 +166,7 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
     2. `rustup component add rust-src --toolchain nightly-x86_64-pc-windows-msvc`
     3. `rustup update`
 
-### Linux/Other
+### Linux/Other Client
 * Clang(-C++)/gcc(g++)
 * CMake
 * Ninja (preferred, cmake generator is overridable)
@@ -174,7 +174,7 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * Optional CUDA-toolkit (for cude-interop)
 * ffmpeg
 
-### Android (All Flavors)
+### Android Clients (All Flavors)
 * Install [Android Studio](https://developer.android.com/studio),
 * Open the SDK Manager and install:
   * SDK Platforms ->  Android 13 (**API level 33**)
@@ -214,6 +214,16 @@ If the repository has been cloned with `git clone` only, before you begin making
 3. Check the folder *build/(debug/release)/alxr_client_android*
 4. Install via Sidequest or ADB
 
+**Please note there is an issue with building android clients on windows**, `cargo-apk/xtask` will hang waiting on the jdk compiler process to exit and never does, if you would like to still build on windows there are 2 workarounds you can either do:
+
+Open `openxr-client\alxr-engine-sys\android` in android studio, pick the appriopriate "active build variant", build once and leave android-studio open and then run `cargo apk/xtask` as many times you want.
+
+**Or**
+
+Once the build reaches the point of hanging indefinitely, open task manager, search for `OpenJDK Platform binary` process (or whichever jdk compiler you maybe using) and when you see 0% CPU activity manually kill the process.
+
+The first method is a lot simpler and you only need to build in android-studio once and leave it running.
+
 ## Dev Builds for Non-Android Platforms (Linux/Win/etc)
 1. `CD` to the root of ALVR folder
 2. Optional: `cargo update`
@@ -235,3 +245,13 @@ If the repository has been cloned with `git clone` only, before you begin making
 3. `cargo apk build -p alxr-(android-client|client-quest|client-pico) (--release) (--target-dir=target/(quest|pico)*)`
 4. and/or `cargo apk run -p alxr-(android-client|client-quest|client-pico) (--release) (--target-dir=target/(quest|pico)*)`
 * If testing multiple android flavors please set `--target-dir` option as workaround to a limitation of cargo-apk, if not incorrect shared libraries for specific platform will be packaged.
+
+**Please note there is an issue with building android clients on windows**, `cargo-apk/xtask` will hang waiting on the jdk compiler process to exit and never does, if you would like to still build on windows there are 2 workarounds you can either do:
+
+Open `openxr-client\alxr-engine-sys\android` in android studio, pick the appriopriate "active build variant", build once and leave android-studio open and then run `cargo apk/xtask` as many times you want.
+
+**Or**
+
+Once the build reaches the point of hanging indefinitely, open task manager, search for `OpenJDK Platform binary` process (or whichever jdk compiler you maybe using) and when you see 0% CPU activity manually kill the process.
+
+The first method is a lot simpler and you only need to build in android-studio once and leave it running.
