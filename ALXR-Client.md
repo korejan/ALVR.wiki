@@ -20,7 +20,7 @@ Pico users please note only Pico 4 and Pico Neo 3 (any variant) have OpenXR runt
     * Linux, Windows, Android
 
 # Tested HMDs / Devices
-* Quest 2 (Both Mobile & PC Oculus OpenXR run-times)
+* Quest 1 / 2 / Pro (Both Mobile & PC Oculus OpenXR run-times)
 * Pico 4
 * Pico Neo 3 Link - Pro, Pro Eye with PUI v4.8.x and above
 * Vive Focus 3
