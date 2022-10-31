@@ -9,6 +9,8 @@ This project is still a work in progress, audio & microphone support is currentl
 
 Pico users please note only Pico 4 and Pico Neo 3 (any variant) have OpenXR runtimes.
 
+HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported, only HoloLens 2 has an OpenXR runtime.
+
 # Tested OpenXR Runtimes
 * Windows Mixed Reality
     * Hololens 2 (Arm64, x64-emulator), Windows-x64 
