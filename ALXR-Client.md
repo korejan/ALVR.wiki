@@ -12,6 +12,7 @@ Pico users please note only Pico 4 and Pico Neo 3 (any variant) have OpenXR runt
 HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported, only HoloLens 2 has an OpenXR runtime and is supported.
 
 # Tested OpenXR Runtimes
+* MagicLeap 2
 * Windows Mixed Reality
     * Hololens 2 (Arm64, x64-emulator), Windows-x64 
 * Oculus PC and Mobile
@@ -22,6 +23,7 @@ HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported
     * Linux, Windows, Android
 
 # Tested HMDs / Devices
+* MagicLeap 2
 * Quest 1 / 2 / Pro (Both Mobile & PC Oculus OpenXR run-times)
 * Pico 4
 * Pico Neo 3 Link - Pro, Pro Eye with PUI v4.8.x and above
