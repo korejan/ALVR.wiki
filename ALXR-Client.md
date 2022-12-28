@@ -23,7 +23,7 @@ HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported
     * Linux, Windows, Android
 
 # Tested HMDs / Devices
-* MagicLeap 2
+* MagicLeap 2 (Audio not working)
 * Quest 1 / 2 / Pro (Both Mobile & PC Oculus OpenXR run-times)
 * Pico 4
 * Pico Neo 3 Link - Pro, Pro Eye with PUI v4.8.x and above
