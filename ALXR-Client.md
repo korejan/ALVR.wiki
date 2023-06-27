@@ -44,7 +44,7 @@ HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported
 # Usage
 ## All Versions
 
-Download the [ALVR server](https://github.com/alvr-org/ALVR/releases/tag/v18.2.3) (v18.2.3 as of writing), follow the steps to install, setup and run on any of the supported platforms. 
+Download the [ALVR server](https://github.com/korejan/ALXR-nightly/releases), follow the steps to install, setup and run on any of the supported platforms. 
 
 Please disable the `Foveated encoding` option in the ALVR dashboard before use, this is currently not supported in the latest stable builds (***but is supported in nightly buids***) and will cause the views to be incorrectly rendered.
 
