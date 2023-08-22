@@ -189,7 +189,7 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * If already defined, `unset ANDROID_HOME` prior to building ALXR.
 * Install rust components:
     * `rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android i686-linux-android`
-    * `cargo install cargo-apk --git https://github.com/korejan/android-ndk-rs.git --branch android-manifest-entries`
+    * `cargo install cargo-apk --git https://github.com/korejan/cargo-apk.git --branch android-manifest-entries`
       * Do not install other versions, they currently do not generate some of the required Android manifest entries.
 
 ## Pre-Build
