@@ -1,5 +1,5 @@
 # About & Status
-ALXR is a cross-platform/device OpenXR based client for ALVR. It can be used to stream to a variety of standalone, wired, smartphone, DIY VR and AR headsets with support for features such as hand-tracking, Quest/Pico/Focus3/XR Elite passthrough modes, facial & eye tracking, AR non-opaque environmental blend modes.
+ALXR is a cross-platform/device OpenXR based client for ALVR. It can be used to stream to a variety of standalone, wired, smartphone, DIY VR and AR headsets with support for features such as hand-tracking, facial & eye tracking, Quest/Pico/Focus3/XR Elite/Lynx R-1 passthrough modes, AR non-opaque environmental blend modes.
 
 Project development videos can found [here](https://www.youtube.com/channel/UCiQJD2ObVjsZvxw60J7rIZw)
 
