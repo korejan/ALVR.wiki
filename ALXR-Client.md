@@ -48,15 +48,6 @@ HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported
 
 Download the [ALVR server](https://github.com/korejan/ALXR-nightly/releases), follow the steps to install, setup and run on any of the supported platforms. 
 
-When selecting a controller emulation profile in the ALVR server dashboard, with the exception of quest controllers, if the real (OpenXR) controller and emulated profile are the same, you will need to zero out both position and rotation offset, if the emulation profile is different you may need to try slightly different position/rotation offsets to better align with the real (OpenXR) controllers. In the ALVR dashboard, go to the headset tab, enable the "Show advanced options", and goto the controller section:
-
-![image](https://user-images.githubusercontent.com/64199710/176484192-c449ca9c-1d49-40c6-8b4d-5805a42b310a.png)
-
-
-Please note, If you change the controller emulation profile afterwards these offsets will be reset and you will need to set them again.
-
-In the future the ALVR server will be changed to include multiple sets of profiles for each [OpenXR interaction profile](https://www.khronos.org/registry/OpenXR/specs/1.0/html/xrspec.html#semantic-path-interaction-profiles).
-
 ## Non Android Platforms (Linux, Windows, etc)
 1. Set an active OpenXR runtime for the headset you wish the client to use. If you do not know how to do this you can use the tool [OpenXR explorer](https://github.com/maluoi/openxr-explorer).
 2. Start the ALVR server/SteamVR
