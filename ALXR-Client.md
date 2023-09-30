@@ -171,11 +171,12 @@ If you plan to use the "Tracking Only Ref" option with two headsets **on the sam
 * ffmpeg
 
 ### Android Clients (All Flavors)
+* if building on Linux you may need to install the package `gcc-multilib`
 * Install [Android Studio](https://developer.android.com/studio),
   * JDK v17 is required.
 * Open the SDK Manager and install:
   * SDK Platforms ->  Android API 34
-  * SDK Tools -> **NDK v26.0.10792818**, **CMAKE 3.22.1** 
+  * SDK Tools -> **Android SDK Build-Tools 34.0.0**, **NDK v26.0.10792818**, **CMAKE 3.22.1**,
 * Check JDK v17 is installed/selected in sdkmanager/android-studo.
 * Set the environment variables `ANDROID_SDK_ROOT`, `ANDROID_NDK_ROOT`
 * You may also need to set `JAVA_HOME`, you can refer to the jre included with android studio, typically the path for this is:
