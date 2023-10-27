@@ -19,6 +19,7 @@ HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported
 * Oculus PC and Mobile
 * Pico OpenXR Mobile
 * Vive Wave OpenXR
+* [VirtualDesktop-OpenXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR)
 * SteamVR (OpenXR) - Linux and Windows
 * Monado
     * Linux, Windows, Android
