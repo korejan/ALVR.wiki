@@ -13,7 +13,8 @@ HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported
 
 # Tested OpenXR Runtimes
 * Lynx R-1
-* Magic Leap 2
+* Magic Leap 2 (device/standalone runtime)
+* Magic Leap Remote Rendering
 * Windows Mixed Reality
     * Hololens 2 (Arm64, x64-emulator), Windows-x64 
 * Oculus PC and Mobile
@@ -24,8 +25,6 @@ HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported
 * Monado
     * Linux, Windows, Android
 * [Meta XR Simulator](https://streamable.com/cuxtd2)
-* Magic Leap ML2
-* Magic Leap Remote Rendering
 
 # Tested HMDs / Devices
 * [Lynx R-1](https://youtu.be/_bNeXW2DE_A)
