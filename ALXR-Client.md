@@ -23,6 +23,7 @@ HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported
 * SteamVR (OpenXR) - Linux and Windows
 * Monado
     * Linux, Windows, Android
+* [Meta XR Simulator](https://streamable.com/cuxtd2)
 
 # Tested HMDs / Devices
 * [Lynx R-1](https://youtu.be/_bNeXW2DE_A)
