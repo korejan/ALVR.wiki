@@ -100,7 +100,7 @@ If you would like to use a wired USB connection, please follow [these instructio
 The generic version (_alxr-client.apk_) uses the [cross-vendor android OpenXR loader](https://www.khronos.org/registry/OpenXR/specs/1.0/loader.html#android-active-runtime-location).
 
 If the device has a system installed OpenXR runtime compitable with the cross-vendor android loader (such as the Vive Focus 3) no futher action is required, if the runtime is not system/vendor provided (e.g. Monado for Android) you must do the following:
-1. Install [installable_runtime_broker-release.apk](https://github.com/korejan/ALVR/releases/download/v0.7/installable_runtime_broker-release.apk), this is the [OpenXR runtime broker](https://www.khronos.org/registry/OpenXR/specs/1.0/loader.html#android-active-runtime-location).
+1. Install [runtime_broker](https://play.google.com/store/apps/details?id=org.khronos.openxr.runtime_broker) (available on google playstore), this is the [OpenXR runtime broker](https://www.khronos.org/registry/OpenXR/specs/1.0/loader.html#android-active-runtime-location).
 2. Run the runtime broker and in the UI select an OpenXR runtime to make active:
 
 ![Screenshot_20220608-093245235](https://user-images.githubusercontent.com/64199710/172571833-d4f5a166-06fd-4228-95b6-aa3e61c062ff.jpg)
