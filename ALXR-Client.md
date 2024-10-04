@@ -127,7 +127,7 @@ Before starting please make sure that your device has the minimum required Vulka
 ![Screenshot_20220608-103615597](https://user-images.githubusercontent.com/64199710/172585263-416484f5-516e-4af0-b219-f181234d3c9f.jpg)
 
 5. Run [OpenXR runtime broker](#android---generic) and select Monado as the active OpenXR runtime.
-6. Test everything works by installing and running the [hello_xr](https://github.com/KhronosGroup/OpenXR-SDK-Source/releases/download/release-1.0.34/hello_xr-Vulkan-release-1.0.34.apk) app
+6. Test everything works by installing and running the [hello_xr](https://github.com/KhronosGroup/OpenXR-SDK-Source/releases/download/release-1.1.41/hello_xr-Vulkan-release-1.1.41.apk) app
 7. If your device supports selecting diffent display refresh rates, Monado has partial support for the [XR_FB_display_refresh_rate](https://www.khronos.org/registry/OpenXR/specs/1.0/html/xrspec.html#XR_FB_display_refresh_rate) OpenXR extension. Before running ALXR (or any OpenXR android app that supports using this extension) select your desired refresh rate.
 8. Just before running alxr-client (or other OpenXR apps), place/hold the device in the desired orientation as Monado will use this as the base orientation on start-up.
 9. Run alxr-client
