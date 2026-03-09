@@ -5,8 +5,6 @@ Project development videos can found [here](https://www.youtube.com/channel/UCiQ
 
 Stable release builds are [here](https://github.com/korejan/ALVR/releases), Nightly builds are [here](https://github.com/korejan/ALXR-nightly/releases)
 
-This project is still a work in progress, audio & microphone support is currently android (all flavors) only.
-
 Pico users please note only Pico 4 and Pico Neo 3 (any variant) have OpenXR runtimes.
 
 HoloLens (1st gen) does not have an OpenXR runtime, this device is not supported, only HoloLens 2 has an OpenXR runtime and is supported.
